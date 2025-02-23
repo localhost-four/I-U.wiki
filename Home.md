@@ -1,0 +1,7 @@
+Welcome to the I-U wiki!
+# Core I-U OR PAI
+Literally the entire PAE project, aka a home neural network with its strange responses to queries, sometimes frightening. <br>
+Much of what I kept silent about is located right here, the entire huge machine that is the core of the project itself. <br>
+It was created as part of an experiment, designed to create the illusion of life, a more advanced version <br>
+Okay, couple reveal a little secret, this part is experimental and under control... <br>
+[localhost-four](https://github.com/localhost-four) <-- Catalog of all my developments, also known as a collection.<br>
